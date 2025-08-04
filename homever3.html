@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+<style>
+      body{
+    background-color: wheat;
+}
+
+
+
+
+/* upper navigation bar*/
+
+
+
+#nav1{
+    background-color: white;
+    border-style:double;
+    border-color:blueviolet;
+    text-align:center;
+    height: 40px;
+    width:100%;
+    
+   
+}
+#dactive,#active{
+
+    font-size:80%;
+    
+    display:inline-block;
+    margin-top:5px;
+    margin-bottom: 2px;
+    padding: 15px;
+    
+    background-color: white;
+    border-radius:10px;
+    line-height:10%;
+    
+    
+
+}
+#active{
+    background-color: rgb(175, 195, 211);
+}
+#active:hover{
+    background-color:  rgb(175, 195, 211);
+    box-shadow: 4px 4px 5px rgb(137, 134, 134);
+    
+}
+#dactive:hover{
+    background-color:  aliceblue;
+
+    box-shadow: 4px 4px 5px rgb(137, 134, 134);
+
+}
+/*profile pic*/
+
+#dp{
+    display:inline;
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    border-color: black;
+    border-style: solid;
+    float:right;
+    margin-right:50%;
+}
+
+
+/*discovering name*/
+
+#text{
+    background-color:wheat;
+    font-style: italic;
+    font-weight: 400;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width:150px;
+    display:inline-block;
+    float:left;
+    
+
+}
+#cover{
+    background-color:wheat;
+    color:wheat;
+    transform: translatex(-150px);
+    display: inline-block; 
+    width: 150px;
+    animation-name:slideRightAni;
+    animation-duration:3s;
+}
+@keyframes slideRightAni{
+    to{transform: translateX(0px);}
+}
+
+#intro{
+    
+    border-style:solid;
+    width:300px;
+    height:220px;
+    overflow-y: auto;
+    background-color: #fff;
+}
+
+/* Lower navigation bar*/
+
+#nav2{
+    background-color: rgb(96, 98, 97);
+    font-size:80%;
+    width:96%;
+    margin-left:1%;
+    margin-right:0px;
+
+    text-align:center;
+    padding:1%;
+
+
+}
+table{
+    display: inline-block;
+}
+.col1,.col2,.col3{
+    padding-left:20px;
+    padding-right:20px;
+    
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+
+</style>
+</head>
+<body>
+    <!-- navigation bar -->
+    <header>
+        <nav id="nav1">
+                <a href="homever3.html" style="text-decoration: none;" id="active" class="nav">home</a>
+                <a href="portfolio.html" style="text-decoration: none;" id="dactive"  class="nav" >portfolio</a>
+                <a href="contact.html" style="text-decoration: none;" id="dactive"  class="nav" > contact me</a>
+            </nav>
+    </header>
+
+<br>
+    <main>
+
+        <!--profile pic-->
+        <img id="dp" src="https://imgs.search.brave.com/rwE-hC6ESt3hBJZhImPkb-KvU26bLDKVe-OKv1y50-M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzE0LzQz/LzU1LzE0NDM1NWQ3/YjM2YzVmNjQ2NDM1/NDIzNzk4MjgxY2U5/LmpwZw">
+
+
+        <!-- discover name -->
+        <span id="text">My Name Is Rohit</span>
+        <span id="cover">g</span>
+
+
+        <!--introduction paragraph-->
+        <br>
+        <p id="intro">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, eum. Eveniet molestias tenetur, animi fugiat voluptatum dolorem exercitationem iure aperiam nostrum excepturi, blanditiis deserunt corporis repudiandae, porro sunt quasi cum!Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, corrupti dolore quam mollitia assumenda atque laboriosam doloribus cumque nisi odit dicta distinctio, blanditiis repellat id corporis, qui praesentium magni <temporibus class="lorem">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore sint quas nobis, amet iusto soluta omnis exercitationem consequuntur, non accusamus quod vitae cum laboriosam tenetur dolore fuga voluptatem eveniet qui?</temporibus></p>
+    </main>
+
+
+    <!-- lower nav bar -->
+    <footer>
+        <nav id="nav2">
+            <table>
+                <tr>
+                    <th class="col1">Main</th>
+                    
+                    <th  class="col2">Social</th>
+                    <th  class="col3"><a href="terms.html">Terms</a></th>
+                </tr>
+
+                <tr>
+                    <td class="col1">Home </td>
+                    <td  class="col2"><a href="linkedin.com/in/rohit-guha-93a4312a4">Linkedin</a></td>
+                </tr>
+                <tr>
+                    
+                    <td class="col1"><a  href="contact.html" >contact</a></td>
+                    <td class="col2"><a href="https://github.com/dogesh-droid">Github</a></td>
+
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="col2"><a href="https://leetcode.com/u/rohit-guha/">leetcode</a></td>
+                </tr>
+            </table>
+        </nav>
+
+    </footer>
+    
+</body>
+</html>
